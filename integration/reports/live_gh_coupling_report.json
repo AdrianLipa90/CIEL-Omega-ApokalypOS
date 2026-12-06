@@ -1,6 +1,6 @@
 {
   "schema": "ciel-sot-agent/live-gh-coupling-report/v0.1",
-  "generated_at": "2026-12-06T02:32:19.038088+00:00",
+  "generated_at": "2026-12-06T10:54:28.688323+00:00",
   "changed_keys": [
     "agent",
     "demo"
